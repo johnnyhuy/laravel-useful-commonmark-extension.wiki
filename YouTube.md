@@ -1,3 +1,7 @@
+## Type
+
+Inline
+
 ## Syntax
 
 ```text
