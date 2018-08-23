@@ -1,7 +1,13 @@
+## Type
+
+Block
+
 ## Syntax
 
 ```text
-:youtube [YouTube URL]
+:text-[left|right|center]
+[Some text]
+:text-[left|right|center]
 ```
 
 ## Examples
