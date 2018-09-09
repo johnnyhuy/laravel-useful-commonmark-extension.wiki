@@ -36,6 +36,14 @@ Hello!
 :color
 ```
 
+RGB
+
+```markdown
+:color 255,255,255
+Hello!
+:color
+```
+
 RGBA
 
 ```markdown
